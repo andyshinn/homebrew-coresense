@@ -5,8 +5,8 @@
 #   brew tap andyshinn/coresense
 #   brew install --cask coresense
 cask "coresense" do
-  version "0.0.13"
-  sha256 "1b7ea09bc14ebcb0541f5f490e6d50b584a941a4bc1d41f2a2ec503be84878e1"
+  version "0.0.15"
+  sha256 "f462881bf9c16d0e28c0f4fa97951dce60df68db839e9b6799f85829b95c071b"
 
   url "https://github.com/andyshinn/coresense/releases/download/v#{version}/CoreSense-#{version}-universal.dmg"
   name "CoreSense"
